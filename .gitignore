@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment Variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Build folders
+dist/
+build/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+*.log
